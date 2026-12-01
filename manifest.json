@@ -1,0 +1,50 @@
+{
+ "format": 1,
+ "models": {
+  "noctis": {
+   "version": "0.1.0",
+   "notes": "First release: faces, mood and day cycle, weather, clock and forecast on screen, and updates over the internet.",
+   "firmware": {
+    "url": "firmware/0.1.0/noctis.bin",
+    "sha256": "1f208c8585f697ad16963e61dae56ecc29aaf3cddc7117490c5d4cd710d874a2",
+    "size": 1274176
+   },
+   "webapp": {
+    "version": "0.1.0",
+    "url": "webapp/0.1.0/noctis.bin",
+    "sha256": "bf25de09104b9aa34c7fad40e3b17080d4c000a9a2e8db30644cddac72276085",
+    "size": 393216
+   }
+  },
+  "goblin_1screen": {
+   "version": "0.1.0",
+   "notes": "First release: faces, mood and day cycle, weather, clock and forecast on screen, and updates over the internet.",
+   "firmware": {
+    "url": "firmware/0.1.0/goblin_1screen.bin",
+    "sha256": "4461a24980a9841492a636aa071b4a2e75627b93207e0a743a3213b2d1cef246",
+    "size": 1249824
+   },
+   "webapp": {
+    "version": "0.1.0",
+    "url": "webapp/0.1.0/goblin_1screen.bin",
+    "sha256": "1b729ef9a760f731db2ecba85bcc104e06f69743f851ca6a6310eaed18526530",
+    "size": 393216
+   }
+  },
+  "goblin_2screens": {
+   "version": "0.1.0",
+   "notes": "First release: faces, mood and day cycle, weather, clock and forecast on screen, and updates over the internet.",
+   "firmware": {
+    "url": "firmware/0.1.0/goblin_2screens.bin",
+    "sha256": "2330fc4c1561880a897186a78eed8429284ff1f7d171bd8a274d44ab615a95cf",
+    "size": 1244656
+   },
+   "webapp": {
+    "version": "0.1.0",
+    "url": "webapp/0.1.0/goblin_2screens.bin",
+    "sha256": "b36a4e14ba9e3e453a36d16d5ce838f0eb82bbc99417773284babf97e447d150",
+    "size": 393216
+   }
+  }
+ }
+}
