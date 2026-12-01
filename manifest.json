@@ -2,47 +2,47 @@
  "format": 1,
  "models": {
   "noctis": {
-   "version": "0.1.0",
-   "notes": "First release: faces, mood and day cycle, weather, clock and forecast on screen, and updates over the internet.",
+   "version": "0.1.1",
+   "notes": "Weather fix: forecast hours and daily high, low and rain chance now follow the local time zone.",
    "firmware": {
-    "url": "firmware/0.1.0/noctis.bin",
-    "sha256": "1f208c8585f697ad16963e61dae56ecc29aaf3cddc7117490c5d4cd710d874a2",
-    "size": 1274176
+    "url": "firmware/0.1.1/noctis.bin",
+    "sha256": "109721d5a2b9662d1319028a99d0e1ed69aecc7d16b4f2f0cf1ab15299074b58",
+    "size": 1274288
    },
    "webapp": {
-    "version": "0.1.0",
-    "url": "webapp/0.1.0/noctis.bin",
-    "sha256": "bf25de09104b9aa34c7fad40e3b17080d4c000a9a2e8db30644cddac72276085",
+    "version": "0.1.1",
+    "url": "webapp/0.1.1/noctis.bin",
+    "sha256": "d457b4acf6e2a514f1e064c6d1449166aa92143d872efe5d601cebae5b4d6a82",
     "size": 393216
    }
   },
   "goblin_1screen": {
-   "version": "0.1.0",
-   "notes": "First release: faces, mood and day cycle, weather, clock and forecast on screen, and updates over the internet.",
+   "version": "0.1.1",
+   "notes": "Weather fix: forecast hours and daily high, low and rain chance now follow the local time zone.",
    "firmware": {
-    "url": "firmware/0.1.0/goblin_1screen.bin",
-    "sha256": "4461a24980a9841492a636aa071b4a2e75627b93207e0a743a3213b2d1cef246",
+    "url": "firmware/0.1.1/goblin_1screen.bin",
+    "sha256": "9f0370a0649256af9593402a12f35b97a1ac069c2f624ea313669f8a44a38d4f",
     "size": 1249824
    },
    "webapp": {
-    "version": "0.1.0",
-    "url": "webapp/0.1.0/goblin_1screen.bin",
-    "sha256": "1b729ef9a760f731db2ecba85bcc104e06f69743f851ca6a6310eaed18526530",
+    "version": "0.1.1",
+    "url": "webapp/0.1.1/goblin_1screen.bin",
+    "sha256": "25f80dfc37ed9d7054eb5966fa4505b6af4a4a7888c6a26badd3fa9e79546c3d",
     "size": 393216
    }
   },
   "goblin_2screens": {
-   "version": "0.1.0",
-   "notes": "First release: faces, mood and day cycle, weather, clock and forecast on screen, and updates over the internet.",
+   "version": "0.1.1",
+   "notes": "Weather fix: forecast hours and daily high, low and rain chance now follow the local time zone.",
    "firmware": {
-    "url": "firmware/0.1.0/goblin_2screens.bin",
-    "sha256": "2330fc4c1561880a897186a78eed8429284ff1f7d171bd8a274d44ab615a95cf",
+    "url": "firmware/0.1.1/goblin_2screens.bin",
+    "sha256": "0ce372e5058e53e51d55302e08d14157bdccaf5c5bf848eea1f4ca14f1d1d43a",
     "size": 1244656
    },
    "webapp": {
-    "version": "0.1.0",
-    "url": "webapp/0.1.0/goblin_2screens.bin",
-    "sha256": "b36a4e14ba9e3e453a36d16d5ce838f0eb82bbc99417773284babf97e447d150",
+    "version": "0.1.1",
+    "url": "webapp/0.1.1/goblin_2screens.bin",
+    "sha256": "26658ef17469387be0e2e7820987a88a9cd3504b62084a170f11b691f80f03fc",
     "size": 393216
    }
   }
